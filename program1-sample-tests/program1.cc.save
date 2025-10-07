@@ -1,0 +1,52 @@
+// Copyright 2025 Caleb Bright
+
+#include<iostream>
+#include<string>
+
+using std::cout;
+using std::cin;
+using std::endl;
+
+int convertDecimal(const string& number, int base) {
+  int decValue = 0;
+  int power = 1;
+
+  for (int i = num.length() -1; i>=0; --i) {
+    int digit = number[i] - '0';
+    decValue += digit * power;
+    power *= base;
+  }
+  return decValue;
+}
+
+  int main( {
+    string number;
+    int base;
+    char choice;
+    int count = 0;
+    int maxValue = -1;
+    int maxPosition = -1;
+
+    do {
+      cin >> number >> base >> choice;
+      if (base < 2 || base > 9) {
+        cout << "base not accepted" << endl;
+        return 0;
+      }
+
+      for (char c : number) {
+        if (c < '0' || c > '0' + base - 1) {
+          cout << "invalid digits in number" << endl;
+          return 0;
+        }
+      }
+
+      int devValue = convertDecimal(number, base);
+      cout << decValue << endl;
+      count++;
+      if (decValue > maxValue) {
+        maxValue = decValue;
+        maxPosition = count;
+      }
+
+    } while
