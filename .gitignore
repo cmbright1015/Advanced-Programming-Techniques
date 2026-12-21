@@ -1,0 +1,5 @@
+*.o
+*.gch
+a.out
+*.zip
+.DS_Store
